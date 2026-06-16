@@ -1,0 +1,107 @@
+[
+  {
+    "Developer": "Samanea Hill",
+    "Cluster": [
+      {
+        "Cluster_name": "Albizia",
+        "type": [
+          {
+            "name_type": "Deluxe",
+            "LT": "72m²",
+            "LB": "36m²",
+            "KT": 2,
+            "KM": 1,
+            "carport": 1
+          },
+          {
+            "name_type": "Suite",
+            "LT": "72m²",
+            "LB": "36m²",
+            "KT": 2,
+            "KM": 1,
+            "carport": 1
+          },
+          {
+            "name_type": "Prime (Hook)",
+            "LT": "143m²",
+            "LB": "60m²",
+            "KT": 3,
+            "KM": 2,
+            "carport": 2
+          }
+        ],
+        "facilities": {
+          "Park": {
+            "image_url": ""
+          }
+        },
+        "security": [
+          "Double Gate Entrance",
+          "24 Hour Security",
+          "CCTV Monitoring"
+        ]
+      },
+      {
+        "Cluster_name": "Avilla Nova",
+        "type": [
+          {
+            "name_type": "Nova Grandeur",
+            "LT": "72m²",
+            "LB": "36+m²",
+            "KT": 2,
+            "KM": 1,
+            "carport": 1
+          },
+          {
+            "name_type": "Nova Suite",
+            "LT": "72m²",
+            "LB": "36m²",
+            "KT": 2,
+            "KM": 1,
+            "carport": 1
+          },
+          {
+            "name_type": "Nova Prime",
+            "LT": "143m²",
+            "LB": "60+m²",
+            "KT": 3,
+            "KM": 2,
+            "carport": 2
+          }
+        ],
+        "specification": {
+          "pondasi": "Batu Kali",
+          "dinding": "Bata Ringan (Double Dinding)",
+          "lantai": "Homogenous Tile 60 x 60 cm",
+          "kanopi_teras": "Polycarbonate",
+          "rangka_atap": "Baja",
+          "penutup_atap": "Zincalume",
+          "plafond": "Gypsum",
+          "pintu": "Engineering Door",
+          "jendela_dan_kusen": "Aluminium",
+          "sanitary": "Toto / Setara",
+          "air": "PDAM",
+          "drainase_lingkungan": "Tertutup",
+          "kabel_listrik": "Bawah Tanah",
+          "daya_listrik": {
+            "lb_kurang_dari_36m2": "1300 W",
+            "lb_lebih_dari_36m2": "2200 W"
+          }
+        },"facilities": {
+          "Park": [
+            "Urban Play Park", "Rosemary Garden", "Track of Stones"
+          ],
+          "The Club House": {
+            "name": ""
+          }
+            
+          
+        }
+      }
+    ]
+  },
+  {
+    "Developer": "Maestria",
+    "Cluster": {}
+  }
+]

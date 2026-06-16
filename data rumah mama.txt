@@ -1,0 +1,50 @@
+SAMANEA HILL {
+  Cluster Albizia {
+
+  Type 
+  }
+  
+  Cluster Avilla Nova {
+  Type Home Loft B 2 Lantai
+  LT: 63m² / LB : 107m2
+  KT : 3 / KM : 2
+
+  Type Home Loft B 2 Lantai
+  LT: 63m² / LB : 107m2
+  KT : 3 (1 Kamar tidur bawah) / KM : 2
+  }
+
+}
+
+
+Grande
+  LT : 72m² / LB : 36m2
+  KT : 2 / KM : 1
+
+
+
+
+------------------------------------------------------------------------------
+
+Type Grande Deluxe
+LT : 72m² / LB : 36m2
+KT : 2 / KM : 1
+
+Type Suite
+LT : 72m² / LB : 36m2
+KT : 2 / KM : 1
+------------------------------------------------------------------------------
+Maestria Residences
+Type Loft B 2 Lantai
+LT : 72m² / LB : 58m2
+KT : 3 / KM : 2
+
+Maestria Residences
+Type Suite
+LT : 70m² / LB : 36m2
+KT : 2 / KM : 1
+------------------------------------------------------------------------------
+Cluster Amerta
+Type Deluxe
+LT : 60m² / LB : 32m2
+KT : 2 / KM : 1
