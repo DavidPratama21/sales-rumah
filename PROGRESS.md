@@ -1,241 +1,235 @@
-# 📊 PROGRESS — Website Perumahan Mama Samanea
+# PROGRESS.md — Rumah Pilihan
 
-> **Terakhir diperbarui:** 15 Juni 2026  
-> **Berdasarkan:** PRD Website Perumahan v1.0 (Juni 2026)  
-> **Estimasi Progress Keseluruhan:** ~35–40%
-
----
-
-## ⚠️ Catatan Penting: Perbedaan Tech Stack
-
-PRD menetapkan **React + Vite + React Router v6**, namun implementasi aktual menggunakan **Next.js 16 (App Router)**. Ini bukan masalah — justru lebih baik karena Next.js menyediakan SSR, routing file-based, dan optimasi gambar built-in. Namun, beberapa nama route dan struktur folder berbeda dari PRD.
-
-| PRD                        | Implementasi Aktual         |
-|----------------------------|-----------------------------|
-| React + Vite               | Next.js 16 (App Router)     |
-| React Router v6            | Next.js File-based Routing  |
-| Tailwind CSS               | ✅ Tailwind CSS v4           |
-| JSON statis (`/src/data/`) | `data.json` di root         |
-| Zustand                    | Belum diperlukan            |
+> Tracking progress pengembangan website Rumah Pilihan (Far Point Developer)
+> Update file ini setiap kali ada phase yang selesai atau ada perubahan penting.
 
 ---
 
-## 📋 Progress per Phase (Berdasarkan PRD Timeline)
+## Status Keseluruhan
 
-### Phase 0 — Setup & Planning ✅ SELESAI
-
-| Item                     | Status | Keterangan                                                  |
-|--------------------------|--------|-------------------------------------------------------------|
-| Project boilerplate      | ✅      | Next.js 16 + TypeScript sudah ter-setup                     |
-| Folder structure         | ✅      | `app/`, `components/`, `lib/`, `types/`, `public/`          |
-| Routing setup            | ✅      | File-based routing: `/`, `/katalog`, `/kontak`, `/detail/[slug]` |
-| Dependency install       | ✅      | Tailwind v4, lucide-react, clsx, twMerge, Supabase SDK      |
-| Environment variables    | ✅      | `.env` dengan WA number & feature flags                     |
-| Design system/theme      | ✅      | `globals.css` dengan color tokens (primary, accent, bg-warm)|
-| Font setup               | ✅      | Google Fonts Inter sudah diimport                           |
+| Info | Detail |
+|------|--------|
+| Project | Rumah Pilihan — Portal Properti Far Point |
+| Tech Stack | React TS + Vite + Tailwind CSS + Supabase + Vercel |
+| Repo | `website-mama-samanea` (branch: `development`) |
+| Terakhir diupdate | 18 Juli 2026 |
+| Status saat ini | 🟢 Phase 2 selesai — semua halaman jalan dengan data Supabase live. Next: Phase 8 (QA) |
 
 ---
 
-### Phase 1 — Data & Komponen Dasar 🟡 SEBAGIAN (±60%)
+## Progress Per Phase
 
-| Item                          | Status | Keterangan                                                    |
-|-------------------------------|--------|---------------------------------------------------------------|
-| JSON data dummy lengkap       | 🟡     | `data.json` ada tapi **belum sesuai schema PRD** (kurang: `id`, `slug`, `deskripsi`, `lokasi lat/lng`, `harga`, `foto[]`, `featured`, `badge_label` di Cluster; dan `slug`, `harga`, `status`, `foto[]`, `deskripsi` di Unit) |
-| Komponen Navbar               | ✅      | Sudah ada, responsive dengan hamburger menu mobile            |
-| Komponen Footer               | ✅      | Sudah ada, 3-column grid dengan kontak & navigasi             |
-| Komponen ClusterCard          | 🟡     | Ada sebagai `PropertyCard` tapi menggunakan **data hardcoded**, belum membaca dari JSON |
-| Komponen WAButton             | ✅      | `StickyWaButton` sticky di kanan bawah, deep link ke WA berfungsi |
-| Komponen UnitCard             | ❌      | Belum ada                                                     |
-| Komponen PhotoGallery         | ❌      | Belum ada (detail page hanya 1 foto)                          |
-| Komponen FacilityGrid         | ❌      | Belum ada                                                     |
-| Komponen MapEmbed             | ❌      | Belum ada                                                     |
-| Komponen Breadcrumb           | ❌      | Belum ada (hanya tombol "← Kembali")                         |
-| Komponen KprCalculator        | 🟡     | Ada tapi **non-fungsional** (tampilan saja, hidden by default)|
+### ✅ Phase 0 — Setup Project
+**Status: Selesai**
 
----
-
-### Phase 2 — Homepage 🟡 SEBAGIAN (±50%)
-
-| Section (per PRD)            | Status | Keterangan                                                   |
-|------------------------------|--------|--------------------------------------------------------------|
-| Navbar                       | ✅      | Berfungsi, sticky, responsive                                |
-| Hero Section                 | 🟡     | Ada tapi **tanpa featured cluster card** — hanya teks + CTA. PRD minta 2–3 featured cluster card dengan badge |
-| Semua Perumahan (Preview 6)  | 🟡     | Ada section "Properti Unggulan" tapi hanya **3 card hardcoded** (PRD: 6 dari JSON) + tombol "Lihat Semua" ✅ |
-| Kenapa Pilih Kami             | ✅      | Sudah ada, 3 keunggulan dengan icon                          |
-| Hubungi Kami (CTA WA)        | ✅      | Ada section CTA + tombol WA                                  |
-| Footer                       | ✅      | Berfungsi penuh                                              |
+- [x] Init Vite + React TypeScript
+- [x] Install & konfigurasi Tailwind CSS
+- [x] Install React Router DOM v6
+- [x] Install Supabase client (`@supabase/supabase-js`)
+- [x] Struktur folder sesuai PRD section 8
+- [x] `src/types/index.ts` — TypeScript interfaces (Project, Cluster, UnitType, Lead)
+- [x] `src/lib/supabase.ts` — Supabase client initialization
+- [x] `src/lib/wa.ts` — WhatsApp deep link helper + template pesan kontekstual
+- [x] `src/lib/format.ts` — Helper `formatRp` (Rupiah formatter)
+- [x] `src/constants/config.ts` — WA_NUMBER, SITE_NAME, SOCIAL_LINKS, BRAND_COLORS
+- [x] `src/styles/index.css` — Tailwind directives + CSS custom properties brand color
+- [x] `tailwind.config.ts` — Extended dengan brand colors (`bg-primary`, `text-cream`, dll)
+- [x] `.env.local` template + `.env.example`
+- [x] `.gitignore` (pastikan `.env.local` tidak ter-commit)
+- [x] `src/vite-env.d.ts` — TypeScript declaration untuk `import.meta.env`
 
 ---
 
-### Phase 3 — Halaman /properties (Katalog) 🟡 SEBAGIAN (±40%)
+### ✅ Phase 1 — Komponen Dasar
+**Status: Selesai**
 
-> **Note:** PRD menyebut `/properties`, implementasi menggunakan `/katalog`
+Semua komponen dibangun dari file monolith Gemini Canvas, kemudian di-review, diperbaiki, dan dipecah menjadi 20 file terpisah.
 
-| Section (per PRD)            | Status | Keterangan                                                   |
-|------------------------------|--------|--------------------------------------------------------------|
-| Navbar                       | ✅      | Identik homepage                                             |
-| Section Header               | ✅      | Judul "Katalog Properti" + subjudul                          |
-| Grid Cluster Card            | 🟡     | Hanya **3 card hardcoded** — belum membaca dari JSON. PRD minta semua cluster |
-| Responsive grid              | ✅      | 3 col desktop / 2 col tablet / 1 col mobile                 |
-| CTA Strip WA                 | ❌      | Belum ada ("Tidak menemukan yang cocok?" + tombol WA)        |
-| Filter Bar                   | 🟡     | Ada UI placeholder tapi **tidak fungsional**                 |
-| Footer                       | ✅      | Identik homepage                                             |
+**Bug yang diperbaiki dari versi awal:**
+- [x] Badge `.replace()` → `.replaceAll()` (hanya replace spasi pertama)
+- [x] Featured cluster sekarang ada **di dalam Hero section** (bukan section terpisah)
+- [x] Homepage preview cluster: 3 → **6 cluster** sesuai PRD
+- [x] Tambah tombol eksplisit **"Lihat Cluster"** di footer ClusterCard
+- [x] Maps di ClusterDetail dipindah jadi **section tersendiri** (bukan sidebar)
+- [x] Tambah komponen **`MapEmbed.tsx`** dengan tombol "Buka di Google Maps"
+- [x] Deskripsi unit sekarang dari **data field** `unit.deskripsi` (bukan hardcoded)
+- [x] **`NotFoundPage`** yang proper dengan tombol kembali ke home
+- [x] Dummy data unit types: 4 → **24 unit** (lengkap semua 6 cluster sesuai PRD 2.2)
 
----
+**Komponen yang dibuat (`src/components/`):**
 
-### Phase 4 — Halaman Detail Cluster 🟡 SEBAGIAN (±30%)
+| File | Keterangan |
+|------|------------|
+| `common/Navbar.tsx` | Sticky, responsive, hamburger mobile |
+| `common/Footer.tsx` | Brand + copyright + sosmed (kondisional) |
+| `common/Breadcrumb.tsx` | Navigasi hierarki, hash-based |
+| `common/WAButton.tsx` | WA deep link, icon, new tab |
+| `common/MapEmbed.tsx` | Google Maps iframe + tombol Buka di Maps |
+| `cluster/ClusterCard.tsx` | Card dengan tombol "Lihat Cluster" |
+| `cluster/FacilityGrid.tsx` | Icon emoji + label fasilitas |
+| `unit/UnitCard.tsx` | Spec grid, status badge, harga |
+| `unit/PhotoGallery.tsx` | Foto utama + thumbnail row |
+| `ui/Badge.tsx` | Multi-variant badge |
+| `ui/SectionHeader.tsx` | Judul + subjudul section |
 
-> **Note:** PRD menyebut `/properties/[slug]`, implementasi menggunakan `/detail/[slug]`
+**Halaman yang dibuat (`src/pages/`):**
 
-| Section (per PRD)                  | Status | Keterangan                                              |
-|------------------------------------|--------|---------------------------------------------------------|
-| Navbar + Breadcrumb                | ❌      | Breadcrumb belum ada, hanya link "← Kembali"           |
-| Hero Cluster (Mini Gallery)        | 🟡     | Hanya **1 foto** — PRD minta gallery beberapa foto      |
-| Nama, Developer, Daerah, Harga    | 🟡     | Nama & lokasi ada; **developer** & **harga mulai** belum|
-| Deskripsi                          | ✅      | Ada teks deskripsi                                      |
-| Fasilitas (Grid icon + label)      | ❌      | Belum ada                                               |
-| Tipe Unit (Grid card → detail)     | ❌      | Belum ada — specs hanya ditampilkan sebagai tags         |
-| Google Maps Embed                  | ❌      | Belum ada                                               |
-| CTA WA (pesan otomatis nama cluster)| 🟡    | Ada tombol WA tapi **bukan deep link** (hanya button biasa) |
-| Sidebar info (harga, KT, KM, dll) | ✅      | Ada di sidebar kanan                                    |
-| Footer                            | ✅      | Identik homepage                                        |
+| File | Route |
+|------|-------|
+| `HomePage.tsx` | `/` |
+| `PropertiesPage.tsx` | `/properties` |
+| `ProjectDetailPage.tsx` | `/projects/:slug` |
+| `ClusterDetailPage.tsx` | `/projects/:slug/:clusterSlug` |
+| `UnitDetailPage.tsx` | `/projects/:slug/:clusterSlug/:unitSlug` |
+| `NotFoundPage.tsx` | `*` (404) |
 
----
+**Data (`src/data/`):**
 
-### Phase 5 — Halaman Detail Unit ❌ BELUM DIMULAI
-
-> **PRD:** `/properties/[slug]/[unit]`  
-> **Implementasi:** Belum ada route ini
-
-| Section (per PRD)                  | Status | Keterangan                |
-|------------------------------------|--------|---------------------------|
-| Navbar + Breadcrumb                | ❌      | Belum ada                 |
-| Galeri Foto (slide/thumbnail)      | ❌      | Belum ada                 |
-| Spesifikasi Unit (LT, LB, KT, KM) | ❌     | Belum ada                 |
-| Deskripsi Unit                     | ❌      | Belum ada                 |
-| Tombol WA (pesan otomatis unit)    | ❌      | Belum ada                 |
-| Footer                            | ❌      | Belum ada                 |
-
----
-
-### Phase 6 — Polish & Responsif 🟡 SEBAGIAN (±20%)
-
-| Item                              | Status | Keterangan                                              |
-|-----------------------------------|--------|---------------------------------------------------------|
-| QA Mobile                         | 🟡     | Layout responsif dasar sudah ada, belum di-QA menyeluruh|
-| QA Tablet                         | 🟡     | Grid 2-col sudah ada, belum dites penuh                 |
-| QA Desktop                        | 🟡     | Layout 3-col sudah ada                                  |
-| Animasi ringan                    | 🟡     | Hover effects pada card & tombol ada; transisi halaman belum |
-| Fix UI / konsistensi              | ❌      | Belum dilakukan review final                            |
+| File | Keterangan |
+|------|------------|
+| `dummy.ts` | 2 project, 6 cluster, 24 unit types lengkap |
 
 ---
 
-### Phase 7 — Deploy & Go Live ❌ BELUM DIMULAI
+### ✅ Phase 2 — Database & Supabase Integration
+**Status: Selesai (18 Juli 2026)**
 
-| Item                     | Status | Keterangan                          |
-|--------------------------|--------|-------------------------------------|
-| Deploy ke Vercel         | ❌      | Belum di-deploy                     |
-| Setup custom domain      | ❌      | Belum                               |
-| Data real dari JSON      | ❌      | Masih hardcoded + JSON belum lengkap|
+- [x] Schema + seed dijalankan di Supabase SQL Editor (2 project, 6 cluster, 24 unit — versi SQL milik user, bukan `supabase/seed.mjs`)
+- [x] RLS aktif: anon hanya bisa SELECT projects/clusters/unit_types; leads tertutup
+- [x] Buat `src/hooks/useSupabaseQuery.ts` (helper generik loading/error/cancel)
+- [x] Buat `src/hooks/useProjects.ts` (`useProjects` + `useProject`)
+- [x] Buat `src/hooks/useClusters.ts` (`useClusters` + `useCluster`)
+- [x] Buat `src/hooks/useUnit.ts`
+- [x] Buat `LoadingSkeleton` + `ErrorMessage` components
+- [x] Ganti semua import dari `../data/dummy` ke hooks Supabase (dummy.ts dihapus)
+- [x] Error state terverifikasi (DB mati → pesan error + tombol Muat Ulang, muncul ±7 detik setelah retry supabase-js)
+- [x] Semua 6 route terverifikasi headless browser dengan data live (termasuk 404 untuk slug salah)
 
----
-
-## 🗂️ Inventaris File Saat Ini
-
-### Pages (Routes)
-| Route               | File                              | Status |
-|----------------------|-----------------------------------|--------|
-| `/` (Homepage)       | `app/page.tsx`                   | 🟡     |
-| `/katalog`           | `app/katalog/page.tsx`           | 🟡     |
-| `/kontak`            | `app/kontak/page.tsx`            | ✅     |
-| `/detail/[slug]`     | `app/detail/[slug]/page.tsx`     | 🟡     |
-| `/detail/[slug]/[unit]` | —                             | ❌     |
-
-### Components
-| Komponen (PRD)     | File                                   | Status |
-|--------------------|----------------------------------------|--------|
-| Navbar             | `components/layout/Navbar.tsx`         | ✅     |
-| Footer             | `components/layout/Footer.tsx`         | ✅     |
-| StickyWaButton     | `components/layout/StickyWaButton.tsx`  | ✅     |
-| PropertyCard       | `components/property/PropertyCard.tsx`  | 🟡     |
-| KprCalculator      | `components/property/KprCalculator.tsx` | 🟡     |
-| UnitCard           | —                                      | ❌     |
-| PhotoGallery       | —                                      | ❌     |
-| FacilityGrid       | —                                      | ❌     |
-| MapEmbed           | —                                      | ❌     |
-| Breadcrumb         | —                                      | ❌     |
-
-### Data & Assets
-| Item                    | Lokasi                        | Status                            |
-|-------------------------|-------------------------------|-----------------------------------|
-| JSON data utama         | `data.json`                   | 🟡 Ada tapi belum sesuai schema PRD|
-| Data mentah             | `data rumah mama.txt`         | ✅ Referensi data real             |
-| PDF Brochure            | `public/pdf/` (6 file)        | ✅ Asset tersedia                  |
-| Video poster promo      | `public/video/poster/` (6 file)| ✅ Asset tersedia                 |
-| Video unit rumah        | `public/video/rumah/` (9 file) | ✅ Asset tersedia                 |
+> Catatan: slug unit di database TIDAK semua pakai prefix cluster (contoh: `nova-grandeur`,
+> `casa-suite`, tapi `amerta-loft`, `avilla-grande`). Aman karena app membangun URL dari
+> slug hasil fetch, tidak ada slug yang di-hardcode.
+> `supabase/seed.mjs` tidak dipakai (data sudah diisi via SQL) — biarkan sebagai referensi/backup.
 
 ---
 
-## 🔴 Hal Kritis yang Harus Dikerjakan
+### 🔲 Phase 3 — Homepage
+**Status: Selesai di Phase 1 (frontend-only)**
+> Perlu re-check setelah Phase 2 selesai (data dari Supabase)
 
-### 1. Data Layer — JSON Belum Sesuai PRD
-Data di `data.json` **belum mengikuti schema** yang ditentukan PRD:
-- Cluster belum punya: `id`, `slug`, `deskripsi`, `lokasi (lat/lng)`, `harga`, `foto[]`, `featured`, `badge_label`
-- Tipe Unit belum punya: `id`, `slug`, `harga`, `status`, `foto[]`, `deskripsi`
-- Data masih hardcoded di tiap page, bukan dibaca dari JSON
-
-### 2. Halaman Detail Unit Belum Ada
-Route `/detail/[slug]/[unit]` belum ada sama sekali — ini salah satu dari 4 halaman utama MVP.
-
-### 3. Komponen Penting Belum Dibuat
-- **PhotoGallery** — dibutuhkan di detail cluster & detail unit
-- **FacilityGrid** — dibutuhkan di detail cluster
-- **MapEmbed** — Google Maps embed di detail cluster
-- **Breadcrumb** — navigasi hierarki di semua halaman detail
-- **UnitCard** — card tipe unit di halaman detail cluster
-
-### 4. WA Deep Link Belum Konsisten
-Beberapa tombol WA sudah benar (`wa.me` deep link), tapi tombol di halaman detail hanya `<button>` biasa tanpa link.
+- [x] Hero section dengan featured clusters
+- [x] Grid 6 cluster preview
+- [x] Kenapa Pilih Kami section
+- [x] CTA strip WA
+- [x] Footer
+- [ ] Verifikasi tampil benar dengan data Supabase (after Phase 2)
 
 ---
 
-## 📊 Ringkasan Visual
+### 🔲 Phase 4 — Halaman /properties
+**Status: Selesai di Phase 1 (frontend-only)**
+> Perlu re-check setelah Phase 2
 
-```
-Phase 0: Setup & Planning      ████████████████████ 100%  ✅
-Phase 1: Data & Komponen Dasar  ████████████░░░░░░░░  60%  🟡
-Phase 2: Homepage               ██████████░░░░░░░░░░  50%  🟡
-Phase 3: Halaman /properties    ████████░░░░░░░░░░░░  40%  🟡
-Phase 4: Detail Cluster         ██████░░░░░░░░░░░░░░  30%  🟡
-Phase 5: Detail Unit            ░░░░░░░░░░░░░░░░░░░░   0%  ❌
-Phase 6: Polish & Responsif     ████░░░░░░░░░░░░░░░░  20%  🟡
-Phase 7: Deploy & Go Live       ░░░░░░░░░░░░░░░░░░░░   0%  ❌
-─────────────────────────────────────────────────────
-OVERALL                         ███████░░░░░░░░░░░░░ ~35%
-```
+- [x] Grid semua cluster
+- [x] Section header
+- [x] CTA strip bawah
+- [ ] Verifikasi dengan data Supabase (after Phase 2)
 
 ---
 
-## ✅ Yang Sudah Beres (Bisa Dipertahankan)
+### 🔲 Phase 5 — Detail Project
+**Status: Selesai di Phase 1 (frontend-only)**
 
-1. ✅ Project setup Next.js 16 + TypeScript + Tailwind v4
-2. ✅ Design system (warna, font, theme tokens)
-3. ✅ Navbar responsive + hamburger mobile
-4. ✅ Footer 3-column dengan kontak
-5. ✅ Sticky WhatsApp button (deep link berfungsi)
-6. ✅ PropertyCard component (perlu adaptasi ke data JSON)
-7. ✅ Halaman kontak/tentang lengkap
-8. ✅ Homepage skeleton (Hero + Featured + Keunggulan + CTA)
-9. ✅ Asset video & PDF sudah tersedia di `public/`
+- [x] Gallery foto
+- [x] Deskripsi
+- [x] Fasilitas grid
+- [x] Maps embed + tombol Google Maps
+- [x] Grid cluster
+- [ ] Verifikasi dengan data Supabase (after Phase 2)
 
 ---
 
-## 🎯 Prioritas Pengerjaan Selanjutnya (Rekomendasi)
+### 🔲 Phase 6 — Detail Cluster
+**Status: Selesai di Phase 1 (frontend-only)**
 
-1. **Perbaiki `data.json`** sesuai schema PRD (Developer → Cluster → Unit hierarchy)
-2. **Buat data layer** — fungsi helper untuk membaca JSON, bukan hardcoded
-3. **Buat komponen PhotoGallery** — dipakai di 2 halaman
-4. **Bangun halaman Detail Unit** (`/detail/[slug]/[unit]`)
-5. **Lengkapi Detail Cluster** — tambah FacilityGrid, UnitCard, MapEmbed, Breadcrumb
-6. **Konsistenkan WA deep link** di semua tombol
-7. **Polish & deploy**
+- [x] Gallery foto
+- [x] Hero info + harga + WA button
+- [x] Deskripsi multi-paragraf
+- [x] Fasilitas grid
+- [x] Grid unit types
+- [x] Maps embed (section tersendiri)
+- [x] CTA strip merah marun
+- [ ] Verifikasi dengan data Supabase (after Phase 2)
+
+---
+
+### 🔲 Phase 7 — Detail Unit
+**Status: Selesai di Phase 1 (frontend-only)**
+
+- [x] Gallery foto dengan thumbnail
+- [x] Spec card (LT/LB/KT/KM/Harga/Status)
+- [x] Deskripsi dari data field
+- [x] WA button kontekstual
+- [ ] Verifikasi dengan data Supabase (after Phase 2)
+
+---
+
+### 🔲 Phase 8 — Polish & QA
+**Status: Belum dimulai**
+
+- [ ] QA Homepage — mobile, tablet, desktop
+- [ ] QA Properties — mobile, tablet, desktop
+- [ ] QA Project Detail — mobile, tablet, desktop
+- [ ] QA Cluster Detail — mobile, tablet, desktop
+- [ ] QA Unit Detail — mobile, tablet, desktop
+- [ ] QA 404 Page
+- [ ] Cek semua WA deep link berfungsi
+- [ ] Cek semua navigasi breadcrumb
+- [ ] Cek semua foto placeholder terganti foto asli
+- [ ] Cek Maps embed tampil di semua cluster & project
+- [ ] Animasi hover card semua konsisten
+- [ ] Cek responsive grid di semua halaman
+
+---
+
+### 🔲 Phase 9 — Deploy & Go Live
+**Status: Belum dimulai**
+
+- [ ] Pilih & beli domain
+- [ ] Setup Vercel project dari GitHub
+- [ ] Set environment variables di Vercel dashboard
+- [ ] Input data real Far Point ke Supabase
+- [ ] Upload foto asli ke Supabase Storage
+- [ ] Update `maps_url` per cluster & project
+- [ ] Update `SOCIAL_LINKS` di `constants/config.ts`
+- [ ] Smoke test semua halaman di production
+- [ ] Share link ke tim Far Point untuk review
+
+---
+
+## Item Pending Konfirmasi
+
+> Harus diselesaikan sebelum Phase 9 (Go Live)
+
+| # | Item | Keterangan | Prioritas |
+|---|------|------------|-----------|
+| 1 | Fasilitas per project | Apakah ada fasilitas bersama antar cluster di satu project? Tanya ke sales | Medium |
+| 2 | Nova Home Loft | Status tipe unit ini masih tentative | Medium |
+| 3 | Nama domain | Belum ditentukan — segera pesan sebelum diambil orang | 🔴 Tinggi |
+| 4 | Spesifikasi unit asli | LT, LB, KT, KM, harga, foto, deskripsi tiap unit | 🔴 Tinggi |
+| 5 | URL Google Maps | Embed URL per cluster dan project | 🔴 Tinggi |
+| 6 | URL Social Media | Instagram, TikTok, Facebook Far Point | Medium |
+| 7 | Foto asli properti | Foto cluster, project, dan unit untuk Supabase Storage | 🔴 Tinggi |
+
+---
+
+## Catatan Dev
+
+- Routing: hash-based (`#/properties`, `#/projects/...`) — sesuai setup saat ini
+- Semua WA link pakai nomor `6282311275889` dari `constants/config.ts`
+- Dummy data ada di `src/data/dummy.ts` — hapus dan ganti dengan Supabase hooks di Phase 2
+- `harga_mulai` di data dummy bukan field di Supabase schema — harus di-derive dari unit harga terendah saat fetch data real
+- `src/assets/hero.png` belum dipakai — Hero masih pakai placeholder URL
+
+---
+
+*PROGRESS.md — Rumah Pilihan (Far Point Developer) — Juli 2026*

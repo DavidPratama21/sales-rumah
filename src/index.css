@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Brand colors — PRD section 7 — registered as Tailwind v4 theme tokens
+   (bg-primary, text-primary, bg-cream, text-dark, text-muted, border-border, ...) */
+@theme {
+  --color-primary: #7c1d2e; /* Merah Marun */
+  --color-primary-hover: #9b2335;
+  --color-cream: #fdf6ec; /* Background */
+  --color-dark: #1a1a1a;
+  --color-muted: #6b6b6b;
+  --color-border: #e8ddd0;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-dark);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
