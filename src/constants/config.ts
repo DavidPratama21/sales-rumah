@@ -21,6 +21,10 @@ export const SOCIAL_LINKS = {
   facebook: "", // TODO: isi URL Facebook Far Point
 };
 
+// Placeholder saat foto_urls kosong di database (foto asli menyusul via Supabase Storage)
+export const FOTO_FALLBACK =
+  "https://placehold.co/800x600/E8DDD0/6B6B6B?text=Foto+Menyusul";
+
 // Brand colors (PRD section 7) — duplikat dari CSS custom properties,
 // dipakai kalau perlu akses warna lewat JS/TS (misal logic kondisional, bukan styling biasa)
 export const BRAND_COLORS = {

@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { FOTO_FALLBACK } from "../../constants/config";
 import { formatRp } from "../../lib/format";
 import { Badge } from "../ui/Badge";
 
@@ -32,7 +33,7 @@ export function ClusterCard({
       <Link to={href} className="block">
         <div className="relative h-48 overflow-hidden">
           <img
-            src={fotoUrl}
+            src={fotoUrl ?? FOTO_FALLBACK}
             alt={nama}
             className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
           />

@@ -206,19 +206,24 @@ Semua komponen dibangun dari file monolith Gemini Canvas, kemudian di-review, di
 
 ---
 
-## Item Pending Konfirmasi
+## Item Pending — Konten (update 19 Juli 2026)
 
-> Harus diselesaikan sebelum Phase 9 (Go Live)
+> ✅ Website SUDAH LIVE di https://rumahpilihan.vercel.app dengan data dummy.
+> Sisa item di bawah semuanya soal KONTEN, bukan kode. Website tetap berfungsi
+> normal tanpa item-item ini (ada fallback), tapi wajib diisi sebelum promosi resmi.
 
-| # | Item | Keterangan | Prioritas |
-|---|------|------------|-----------|
-| 1 | Fasilitas per project | Apakah ada fasilitas bersama antar cluster di satu project? Tanya ke sales | Medium |
-| 2 | Nova Home Loft | Status tipe unit ini masih tentative | Medium |
-| 3 | Nama domain | Belum ditentukan — segera pesan sebelum diambil orang | 🔴 Tinggi |
-| 4 | Spesifikasi unit asli | LT, LB, KT, KM, harga, foto, deskripsi tiap unit | 🔴 Tinggi |
-| 5 | URL Google Maps | Embed URL per cluster dan project | 🔴 Tinggi |
-| 6 | URL Social Media | Instagram, TikTok, Facebook Far Point | Medium |
-| 7 | Foto asli properti | Foto cluster, project, dan unit untuk Supabase Storage | 🔴 Tinggi |
+| # | Item | Keterangan | Status |
+|---|------|------------|--------|
+| 1 | Foto asli properti | Upload ke Supabase Storage bucket `media`, lalu update `foto_urls` di tabel. Sekarang: placeholder | 🔴 Menyusul |
+| 2 | URL Google Maps | Embed URL per cluster & project → kolom `maps_url` (sekarang NULL, tampil fallback) | 🔴 Menyusul |
+| 3 | Link sosmed | Instagram/TikTok/Facebook → `SOCIAL_LINKS` di `src/constants/config.ts` (footer auto-muncul kalau diisi) | 🟡 Menyusul |
+| 4 | Spesifikasi unit asli | Data sekarang dummy — ganti via Supabase Table Editor saat data real ada | 🔴 Menyusul |
+| 5 | Deskripsi real per cluster | Teks sekarang hasil generate — minta copy asli dari tim marketing | 🟡 Menyusul |
+| 6 | Nama domain custom | Sementara pakai rumahpilihan.vercel.app — beli domain lalu attach di Vercel | 🟡 Nanti |
+| 7 | Nova Home Loft | Status tipe unit masih tentative — konfirmasi sales | 🟡 Nanti |
+| 8 | Fasilitas per project | Konfirmasi fasilitas bersama antar cluster ke sales | 🟡 Nanti |
+
+**Resolved:** ✅ Nomor WA = `+62 823-1127-5889` (PRD, sudah dikonfirmasi; nomor lama di .env tidak valid, sudah dihapus) · ✅ Deploy Vercel + env vars · ✅ Supabase live + seeded
 
 ---
 

@@ -78,7 +78,7 @@ export default function UnitDetailPage() {
                 <div key={spec.key}>
                   <p className="text-xs text-muted">{spec.label}</p>
                   <p className="font-semibold text-dark">
-                    {unit[spec.key]}
+                    {unit[spec.key] ?? "-"}
                     {spec.suffix}
                   </p>
                 </div>
