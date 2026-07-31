@@ -1,0 +1,106 @@
+{
+  "_petunjuk": [
+    "Template pengumpulan data properti Far Point. Isi file ini, lalu data bisa di-import ke Supabase.",
+    "Field bertanda WAJIB harus ada. Field lain boleh dikosongkan (null / array kosong) dan diisi menyusul.",
+    "JANGAN ubah nama field (nama, slug, dst) — harus sama persis dengan kolom database.",
+    "slug = versi URL dari nama: huruf kecil semua, spasi jadi strip, tanpa tanda baca.",
+    "  contoh: 'Avilla Nova' -> 'avilla-nova' · 'Nova Prime+' -> 'nova-prime-plus'",
+    "slug harus UNIK di seluruh file (tidak boleh ada dua unit dengan slug sama).",
+    "harga ditulis angka polos tanpa titik/Rp: 850000000 (bukan 'Rp 850.000.000').",
+    "foto_urls: kosongkan dulu ([]) — akan diisi otomatis setelah foto diupload ke Supabase Storage.",
+    "  Yang penting sekarang: kumpulkan file fotonya, beri nama sesuai slug (contoh: avilla-nova-1.jpg)."
+  ],
+
+  "projects": [
+    {
+      "nama": "WAJIB — nama project, contoh: Samanea Hill",
+      "slug": "WAJIB — contoh: samanea-hill",
+      "deskripsi": "Teks panjang tentang project (2-4 paragraf). Pakai \\n\\n untuk pisah paragraf.",
+      "lokasi_nama": "Contoh: Parung Panjang, Bogor",
+      "maps_url": "URL embed Google Maps. Cara ambil: buka Google Maps -> cari lokasi -> Share -> Embed a map -> copy isi src=\"...\" saja",
+      "fasilitas": ["Masjid", "Taman Bermain", "CCTV 24 Jam", "One Gate System"],
+      "foto_urls": []
+    }
+  ],
+
+  "clusters": [
+    {
+      "project_slug": "WAJIB — slug project induknya, contoh: samanea-hill",
+      "nama": "WAJIB — contoh: Avilla Nova",
+      "slug": "WAJIB — contoh: avilla-nova",
+      "deskripsi": "Teks 3-4 paragraf tentang cluster ini. Pakai \\n\\n untuk pisah paragraf.",
+      "lokasi_nama": "Area spesifik cluster, contoh: Parung Panjang",
+      "maps_url": "URL embed Google Maps khusus cluster ini (boleh sama dengan project kalau lokasinya sama)",
+      "fasilitas": ["Masjid", "Taman", "CCTV"],
+      "featured": "true = tampil di hero halaman depan. Pilih 2-3 cluster saja.",
+      "badge_label": "Pilih salah satu: Unggulan / Promo / Stok Terbatas — atau null kalau tidak ada",
+      "foto_urls": []
+    }
+  ],
+
+  "unit_types": [
+    {
+      "cluster_slug": "WAJIB — slug cluster induknya, contoh: avilla-nova",
+      "nama_tipe": "WAJIB — contoh: Nova Grandeur",
+      "slug": "WAJIB — contoh: nova-grandeur",
+      "luas_tanah": "Angka dalam m2, contoh: 96",
+      "luas_bangunan": "Angka dalam m2, contoh: 70",
+      "kamar_tidur": "Angka, contoh: 4",
+      "kamar_mandi": "Angka, contoh: 3",
+      "harga": "Angka polos, contoh: 850000000",
+      "status": "WAJIB — pilih salah satu persis: available / indent / sold",
+      "deskripsi": "Teks deskripsi tipe unit ini (1-2 paragraf)",
+      "foto_urls": []
+    }
+  ],
+
+  "_contoh_terisi": {
+    "keterangan": "Contoh satu set data yang sudah diisi benar — hapus bagian ini saat kirim",
+    "project": {
+      "nama": "Samanea Hill",
+      "slug": "samanea-hill",
+      "deskripsi": "Hunian asri di kawasan Parung Panjang dengan fasilitas lengkap.\n\nDikelilingi area hijau dan dekat akses tol.",
+      "lokasi_nama": "Parung Panjang, Bogor",
+      "maps_url": "https://www.google.com/maps/embed?pb=!1m18!1m12...",
+      "fasilitas": ["Masjid", "Kolam Renang", "CCTV"],
+      "foto_urls": []
+    },
+    "cluster": {
+      "project_slug": "samanea-hill",
+      "nama": "Avilla Nova",
+      "slug": "avilla-nova",
+      "deskripsi": "Cluster terbaru di Samanea Hill.\n\nKonsep nature-inspired living.",
+      "lokasi_nama": "Parung Panjang",
+      "maps_url": "https://www.google.com/maps/embed?pb=!1m18!1m12...",
+      "fasilitas": ["Masjid", "Taman", "CCTV"],
+      "featured": true,
+      "badge_label": "Promo",
+      "foto_urls": []
+    },
+    "unit": {
+      "cluster_slug": "avilla-nova",
+      "nama_tipe": "Nova Grandeur",
+      "slug": "nova-grandeur",
+      "luas_tanah": 96,
+      "luas_bangunan": 70,
+      "kamar_tidur": 4,
+      "kamar_mandi": 3,
+      "harga": 850000000,
+      "status": "available",
+      "deskripsi": "Flagship unit di Avilla Nova dengan bangunan 2 lantai.",
+      "foto_urls": []
+    }
+  },
+
+  "_selain_json_tolong_kumpulkan_juga": {
+    "foto_project": "Min 2 foto per project, landscape, min 1200x800px",
+    "foto_cluster": "Min 3 foto per cluster, landscape, min 800x600px",
+    "foto_unit": "Min 2 foto per tipe unit (tampak depan + interior/denah), min 800x600px",
+    "penamaan_file_foto": "Pakai slug + nomor, contoh: avilla-nova-1.jpg, nova-grandeur-1.jpg",
+    "link_instagram": "URL lengkap, contoh: https://instagram.com/farpoint.id",
+    "link_tiktok": "URL lengkap",
+    "link_facebook": "URL lengkap",
+    "konfirmasi_nova_home_loft": "Tipe ini masih tentative — jadi dijual atau tidak?",
+    "konfirmasi_fasilitas_project": "Ada fasilitas bersama antar cluster dalam satu project?"
+  }
+}
