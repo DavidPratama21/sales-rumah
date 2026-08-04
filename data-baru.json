@@ -1,0 +1,586 @@
+{
+  "meta": {
+    "generated_at": "2026-08-04",
+    "source_documents": [
+      "MaestriaAmerta_LayOut_.pdf",
+      "SamaneaHill_Acacia_DigitalPresentation_Feb19.pdf",
+      "SamaneaHill_AlbiziaBooklet_digital.pdf",
+      "SamaneaHill_AvillaBooklet1_Oct2020.pdf",
+      "AVILLANOVA_GENERAL.pdf"
+    ],
+    "units": {
+      "land_area": "m2",
+      "building_area": "m2",
+      "currency": "IDR"
+    },
+    "notes": "Harga tidak tercantum lengkap di brosur. Field price bernilai null jika tidak tersedia."
+  },
+
+  "projects": [
+    {
+      "id": "maestria-residences",
+      "name": "Maestria Residences",
+      "slug": "maestria-residences",
+      "developer": {
+        "name": "Farpoint",
+        "legal_entity": "PT Investasi Semesta Indonesia",
+        "tagline": "Think Beyond",
+        "other_projects": ["Verde", "Verde Two", "Samanea Hill", "Sequis Tower"]
+      },
+      "tagline": "Rumah Karya Desainer Yori Antar dengan Fasilitas Bintang 5",
+      "concept": "Hunian bertema komunitas yang diangkat dari budaya bersosial rakyat Indonesia",
+      "location": {
+        "area": "Parung Panjang",
+        "region": "Serpong Barat",
+        "province": "Banten / Jawa Barat border",
+        "landmark_roads": ["Jln. Salimah", "Jln. Sudamanik"]
+      },
+      "design_team": [
+        { "name": "Yori Antar", "role": "Arsitek", "works": ["Gelora Bung Karno", "Revitalisasi Danau Toba", "Sumbu Kebangsaan IKN"] },
+        { "name": "Sibarani Sofian", "role": "Master Planner", "works": ["IKN (Ibu Kota Nusantara)", "PIK 2 Extension", "Kota Wisata Cibubur"] },
+        { "name": "Dhaval Barbhaya", "role": "Master Planner", "works": ["Alam Sutera", "Summarecon Bogor", "Woodbine Master Plan, Canada"] }
+      ],
+      "site": {
+        "total_area_ha": 55,
+        "green_area_ha": 10.2,
+        "main_road_width_m": 21,
+        "cluster_road_width_m": 7.5
+      },
+      "facilities": [
+        "Central Park",
+        "Central Lake (Lifestyle Center & Five Star Club House)",
+        "Central Market",
+        "Clubhouse",
+        "Commercial Area",
+        "Welcome Garden",
+        "Central Garden",
+        "Social Garden",
+        "Main Entrance"
+      ],
+      "facility_details": [
+        { "name": "Welcome Garden", "description": "Area sejuk dan nyaman untuk duduk-duduk dan nongkrong bersama teman, tetangga, dan keluarga." },
+        { "name": "Central Garden", "description": "Area olahraga dengan suasana alam, dilengkapi area bermain anak." },
+        { "name": "Social Garden", "description": "Spot untuk acara besar seperti rapat warga, halal bihalal, dan pesta BBQ." }
+      ],
+      "accessibility": {
+        "stations": ["Stasiun Cilejit", "Stasiun Cibokor (future)", "Stasiun Parung Panjang", "St. Lumpang Parayasa"],
+        "toll_exits": ["Exit Tol Serpong", "Exit Tol BSD", "Exit Tol Legok", "Exit Tol Karawaci", "Exit Tol Cikupa", "Exit Tol Alam Sutera"],
+        "nearby_areas": ["Gading Serpong", "Alam Sutera", "Karawaci", "Cisauk", "PIK"]
+      },
+      "market_data": {
+        "property_count_growth_yoy_percent": 14,
+        "average_price_growth_yoy_percent": 12,
+        "note": "Data Parung Panjang, sumber internal perusahaan & data publik"
+      },
+      "clusters": [
+        {
+          "id": "amerta",
+          "name": "Amerta",
+          "status": "New Cluster",
+          "unit_types": [
+            {
+              "id": "maestria-amerta-loft",
+              "name": "Loft",
+              "kavling": "6x12",
+              "land_area": 72,
+              "building_area": 58,
+              "floors": 2,
+              "bedrooms": 3,
+              "bathrooms": 2,
+              "carport_car": 1,
+              "carport_motorcycle": 1,
+              "price": null
+            },
+            {
+              "id": "maestria-amerta-elite",
+              "name": "Elite",
+              "kavling": "5x14",
+              "land_area": 70,
+              "building_area": 58,
+              "floors": 2,
+              "bedrooms": 3,
+              "bathrooms": 2,
+              "carport_car": 1,
+              "carport_motorcycle": 1,
+              "price": null
+            },
+            {
+              "id": "maestria-amerta-deluxe",
+              "name": "Deluxe",
+              "kavling": "5x12",
+              "land_area": 60,
+              "building_area": 32,
+              "floors": 1,
+              "bedrooms": 2,
+              "bathrooms": 1,
+              "carport_car": 1,
+              "carport_motorcycle": 1,
+              "price": null
+            },
+            {
+              "id": "maestria-amerta-suite",
+              "name": "Suite",
+              "kavling": "5x14",
+              "land_area": 70,
+              "building_area": 36,
+              "floors": 1,
+              "bedrooms": 2,
+              "bathrooms": 1,
+              "carport_car": 1,
+              "carport_motorcycle": 1,
+              "price": null
+            },
+            {
+              "id": "maestria-amerta-double-suite",
+              "name": "Double Suite",
+              "kavling": "5x14",
+              "land_area": 70,
+              "building_area": 36,
+              "floors": 1,
+              "bedrooms": 2,
+              "bathrooms": 1,
+              "carport_car": 1,
+              "carport_motorcycle": 1,
+              "price": null
+            },
+            {
+              "id": "maestria-amerta-premier",
+              "name": "Premier",
+              "kavling": "6x14",
+              "land_area": 84,
+              "building_area": 44,
+              "floors": 1,
+              "bedrooms": 2,
+              "bathrooms": 1,
+              "carport_car": 1,
+              "carport_motorcycle": 1,
+              "price": null
+            }
+          ]
+        }
+      ],
+      "marketing_gallery": {
+        "name": "Marketing Gallery & Show Unit",
+        "address": "Ruko De Mansion Blok A No. 20-21, Jl. Jalur Sutera, Alam Sutera",
+        "phone": null,
+        "email": null,
+        "website": null
+      },
+      "disclaimer": "E-flyer ini merupakan alat bantu pemasaran dan penjualan. Gambar merupakan ilustrasi untuk memperjelas penyampaian informasi. Perubahan dan penyempurnaan dapat dilakukan sewaktu-waktu tanpa pemberitahuan terlebih dahulu dan merupakan hak penuh dari PT. Investasi Semesta Indonesia."
+    },
+
+    {
+      "id": "samanea-hill",
+      "name": "Samanea Hill",
+      "slug": "samanea-hill",
+      "developer": {
+        "name": "Farpoint Realty",
+        "legal_entity": "PT Investasi Semesta Indonesia",
+        "experience_years": 33,
+        "tagline": "Think Beyond",
+        "portfolio": {
+          "residential": ["Verde", "Verde Two", "The Hundred", "The Loggia", "Samanea Hill"],
+          "office": ["Sequis Center", "Sequis Tower", "The Hundred Business Hub", "Citi Square Business Park"],
+          "retail": ["Plaza Mebel", "Harco Pasar Baru", "Johar Plaza", "Revo Town"],
+          "hospitality": ["Menteng Regency"]
+        }
+      },
+      "tagline": "Innovation by Design",
+      "concept": "Hunian dekat dengan alam, desain Andra Matin dengan fitur Innercourt di setiap unit",
+      "location": {
+        "area": "Parung Panjang",
+        "surrounded_by": ["Gading Serpong", "BSD City", "Karawaci"],
+        "positioning": "Sunrise Property"
+      },
+      "design_team": [
+        {
+          "name": "Andra Matin (andramatin)",
+          "role": "Architect",
+          "awards": ["Indonesian Architect Association Award", "Aga Khan Award 2022", "Wallpaper Magazine 101 Arsitek Terbaik Dunia (2007)"],
+          "works": ["Banyuwangi International Airport", "GBK Aquatic Center", "Cork & Screw Country Club", "Katamama Hotel", "Potatohead Beach Club", "Infinity Chapel Conrad Hotel", "Gedung Dua8", "Komunitas Salihara", "Tanah Teduh"]
+        },
+        {
+          "name": "Larch Studio",
+          "role": "Landscape Designer",
+          "works": ["Katamama Hotel", "Manarai Beach Club", "Potatohead Beach Club", "Cork & Screw", "Hotel Monopoli", "Union", "Kaum Jakarta", "Attarine", "Beer Hall", "Nara Park"]
+        }
+      ],
+      "site": {
+        "total_area_ha": 25,
+        "green_area_m2": 45000,
+        "green_area_ha": 4.5,
+        "green_ratio_percent": 20,
+        "total_clusters": 3,
+        "main_road_width_m": 20
+      },
+      "awards": [
+        { "name": "Best Affordable Housing Development 2021 (Greater Jakarta)", "issuer": "Rumah123.com" },
+        { "name": "Best Housing Award 2019", "issuer": null },
+        { "name": "Best Compact Housing Architectural Design 2021 (Highly Commended)", "issuer": null }
+      ],
+      "certifications": [
+        { "name": "EDGE - Eco-Friendly Home", "issuer": "Green Building Council Indonesia", "description": "Hemat energi, hemat air & ramah lingkungan" }
+      ],
+      "facilities": {
+        "clubhouse": {
+          "name": "The Club House",
+          "area_m2": 3000,
+          "architect": "Andra Matin",
+          "amenities": [
+            "Swimming Pool (dewasa & anak, dengan Day Bed)",
+            "Fitness Center",
+            "Basketball Court",
+            "Indoor & Outdoor Gym",
+            "Co-Working Space",
+            "Multipurpose Room",
+            "Cafe & Restaurant",
+            "Playground",
+            "Water Playground",
+            "Lounge Semi-Indoor",
+            "Active Park"
+          ]
+        },
+        "area": [
+          "Natural Lake",
+          "Jogging Track",
+          "Jalur Sepeda & Pedestrian",
+          "Urban Play Park",
+          "Rosemary Garden",
+          "Track of Stones",
+          "Palm Plaza",
+          "Outdoor Gym",
+          "Al-Fresco Food Arcade",
+          "Commercial Area / Shops",
+          "BBQ Area",
+          "Cluster Park & Children Playground"
+        ],
+        "services": [
+          "Shuttle Bus Service ke Stasiun Parung Panjang",
+          "Bus Station di Main Gate"
+        ],
+        "security": [
+          "Double-Gate Entrance (Main Gate + Cluster Gate berakses kartu)",
+          "24-Hour Security",
+          "CCTV Monitoring 24 Jam",
+          "Bump Gate",
+          "Penerangan jalan memadai"
+        ]
+      },
+      "accessibility": {
+        "distance_to_station_km": 5,
+        "toll_access": ["Tol Jakarta-Tangerang", "Tol Jakarta-Serpong", "Tol Serpong-Balaraja"],
+        "travel_times": [
+          { "destination": "Stasiun Parung Panjang", "minutes": 15 },
+          { "destination": "Aeon Mall", "minutes": 30 },
+          { "destination": "Summarecon Serpong Mall", "minutes": 40 },
+          { "destination": "Gading Serpong", "minutes": 45 },
+          { "destination": "Karawaci", "minutes": 50 },
+          { "destination": "Tanah Abang Trade Center", "minutes": 55 },
+          { "destination": "Sudirman - Thamrin", "minutes": 60 }
+        ],
+        "commuter_line_stations": ["Parung Panjang", "Cicayur", "Cisauk", "Serpong", "Rawa Buntu", "Sudimara", "Jurangmangu", "Pondok Ranji", "Kebayoran", "Palmerah", "Tanah Abang", "Senayan Barat", "Simprug", "Slipi Petamburan", "Kebon Jati"],
+        "surroundings": {
+          "education": ["Universitas Multimedia Nusantara", "Universitas Prasetya Mulya", "Universitas Atma Jaya"],
+          "commercial": ["Aeon Mall", "Mall Alam Sutera", "IKEA Alam Sutera"],
+          "health": ["Eka Hospital", "Rumah Sakit Medika", "St. Carolus Hospital"],
+          "business": ["BSD Green Office Park", "Foresta Business Park", "Indonesia Convention Exhibition"]
+        }
+      },
+      "investment_notes": {
+        "price_increase_since_launch_percent": 25,
+        "new_developments_in_area": "10+",
+        "infrastructure": ["Stasiun KRL baru", "Tol Rumpin (jalur khusus truk tambang, 11.5 km Parung Panjang - Cigudeg - Rumpin, 8 pintu masuk, 12 jembatan)"]
+      },
+      "signature_features": [
+        { "name": "Innercourt", "description": "Taman di dalam rumah untuk pencahayaan alami & sirkulasi udara optimal. Dapat difungsikan sebagai ruang hobi, kamar tambahan, jacuzzi, fish pond, vertical garden, herb garden, atau playground anak." },
+        { "name": "Cahaya Alami", "description": "Penerangan alami dari pagi hingga sore, membantu membasmi bakteri & jamur." },
+        { "name": "Sirkulasi Optimal", "description": "Desain ventilasi silang meningkatkan sirkulasi udara dan menjaga suhu ruangan tetap sejuk." },
+        { "name": "High Ceiling", "description": "Living room hingga 4.8 m, kamar tidur utama 3 m." },
+        { "name": "Hemat Energi", "description": "Ruang terbuka besar, tidak perlu menyalakan lampu di siang hari." },
+        { "name": "Ruang Tumbuh / Space Extension", "description": "Ruang tambahan serbaguna: kamar tidur, ruang kerja, gudang." },
+        { "name": "Open Plan Layout", "description": "Tata ruang terbuka untuk fleksibilitas aktivitas keluarga." }
+      ],
+      "specification": {
+        "pondasi": "Batu Kali",
+        "dinding": "Bata Ringan (Double Dinding)",
+        "facade": "Bata / Modified Clay (Cluster Albizia)",
+        "lantai": "Homogenous Tile 60 x 60 cm",
+        "kanopi_teras": "Polycarbonate",
+        "rangka_atap": "Baja",
+        "penutup_atap": "Zincalume",
+        "plafond": "Gypsum",
+        "pintu": "Engineering Door",
+        "jendela_kusen": "Aluminium",
+        "sanitary": "Toto / Setara",
+        "air": "PDAM",
+        "drainase_lingkungan": "Tertutup",
+        "kabel_listrik": "Bawah Tanah",
+        "daya_listrik": "LB < 36 m2: 1300 W; LB > 36 m2: 2200 W"
+      },
+      "clusters": [
+        {
+          "id": "acacia",
+          "name": "Cluster Acacia",
+          "cluster_number": 1,
+          "status": "Sold / Serah terima selesai",
+          "land_size_ha": 6,
+          "total_units": 449,
+          "facilities": ["Cluster Park", "Children Playground", "Active Park", "CCTV & Access Gate"],
+          "unit_types": [
+            {
+              "id": "samanea-acacia-deluxe",
+              "name": "Deluxe",
+              "land_area": 72,
+              "building_area": 36,
+              "bedrooms": 2,
+              "bathrooms": 1,
+              "carport": 1,
+              "unit_count": 161,
+              "features": ["Innercourt"],
+              "rooms": ["Carport", "Entrance", "Bathroom", "Living Room", "Kitchen & Dining", "Innercourt", "Bedroom 1", "Bedroom 2"],
+              "price": null
+            },
+            {
+              "id": "samanea-acacia-suite",
+              "name": "Suite",
+              "land_area": 72,
+              "building_area": 36,
+              "bedrooms": 2,
+              "bathrooms": 1,
+              "carport": 1,
+              "unit_count": 239,
+              "features": ["Innercourt", "High Ceiling"],
+              "rooms": ["Carport", "Entrance", "Living Room", "Kitchen & Dining", "Bathroom", "Bedroom I", "Bedroom II", "Innercourt"],
+              "price": null
+            },
+            {
+              "id": "samanea-acacia-prime",
+              "name": "Prime",
+              "variant": "Corner Unit",
+              "land_area": 143,
+              "building_area": 60,
+              "bedrooms": 3,
+              "bathrooms": 2,
+              "carport": 2,
+              "unit_count": 24,
+              "features": ["Innercourt", "High Ceiling", "Biggest Unit", "Bigger Garden"],
+              "rooms": ["Carport", "Entrance", "Side Entrance", "Living Room", "Kitchen & Dining Room", "Innercourt", "Bedroom 1", "Bathroom 1", "Bedroom 2", "Bathroom 2", "Bedroom 3"],
+              "price": null
+            },
+            {
+              "id": "samanea-acacia-business-loft",
+              "name": "Business Loft",
+              "land_area": 107,
+              "building_area": 80,
+              "bedrooms": null,
+              "bathrooms": null,
+              "carport": 1,
+              "unit_count": 25,
+              "features": ["Rumah + Unit Usaha", "2 Lantai"],
+              "price": null
+            }
+          ]
+        },
+        {
+          "id": "albizia",
+          "name": "Cluster Albizia",
+          "cluster_number": 2,
+          "status": "Sold / Serah terima selesai",
+          "theme": "The Garden Boulevard",
+          "facilities": ["Garden Pavilion", "Kids Adventure", "Discovery Park", "Garden Farm", "Sports Garden", "Garden House"],
+          "facility_details": [
+            {
+              "name": "Discovery Park",
+              "description": "Permainan anak dengan struktur permainan terpadu untuk melatih motorik dan imajinasi.",
+              "features": ["Playground Set (Climbers, Slides, Net Climber)", "Seating Area", "Mound Slider", "Cube Climber", "Mound Tunnel", "Mound Climber", "Jogging / Stroller Track"]
+            }
+          ],
+          "special_material": {
+            "name": "Modified Clay Material",
+            "description": "Facade hunian dilapisi materi bangunan inovatif bertekstur alami, ramah lingkungan dan bebas bahan kimia, dengan daya insulasi termal tinggi.",
+            "properties": ["Tahan Api", "Weatherproof", "Ramah Lingkungan", "Berdaya tahan tinggi", "Berdaya insulasi termal"]
+          },
+          "unit_types": [
+            {
+              "id": "samanea-albizia-deluxe",
+              "name": "Deluxe",
+              "badge": "Designer's Choice",
+              "land_area": 72,
+              "building_area": 36,
+              "bedrooms": 2,
+              "bathrooms": 1,
+              "carport": 1,
+              "features": ["Innercourt", "Hemat Listrik", "Tidak Panas", "High Ceiling", "Sirkulasi Optimal", "Cahaya Alami", "Space Extension"],
+              "price": null
+            },
+            {
+              "id": "samanea-albizia-suite",
+              "name": "Suite",
+              "land_area": 72,
+              "building_area": 36,
+              "bedrooms": 2,
+              "bathrooms": 1,
+              "carport": 1,
+              "features": ["Innercourt", "High Ceiling", "Space Extension"],
+              "price": null
+            },
+            {
+              "id": "samanea-albizia-prime",
+              "name": "Prime",
+              "variant": "Corner Unit",
+              "badge": "Extra Large",
+              "land_area": 143,
+              "building_area": 60,
+              "bedrooms": 3,
+              "bathrooms": 2,
+              "carport": 2,
+              "features": ["Innercourt", "Garden View", "High Privacy"],
+              "price": null
+            }
+          ]
+        },
+        {
+          "id": "avilla",
+          "name": "Cluster Avilla",
+          "cluster_number": 3,
+          "status": "Available",
+          "tagline": "Perfection by Design",
+          "positioning": "Cluster Premium, posisi terdepan & paling strategis - tepat di depan Boulevard utama dengan direct access ke Club House (1 menit jalan kaki)",
+          "concept": "Resort",
+          "price_from": 400000000,
+          "price_from_label": "Mulai dari 400 Jutaan",
+          "installment_from": 3000000,
+          "installment_from_label": "Cicilan mulai dari 3 Jutaan/Bulan",
+          "facilities": ["Lush Corridor", "The Oasis", "Rosemary Field", "Serendipity Walk", "Sanctuary Pathway", "Yoga Park", "Playground", "Outdoor Gymnasium"],
+          "unit_types": [
+            {
+              "id": "samanea-avilla-grande",
+              "name": "Grande",
+              "land_area": 72,
+              "building_area": 36,
+              "bedrooms": 2,
+              "bathrooms": 1,
+              "carport": 1,
+              "features": ["Innercourt", "High Ceiling"],
+              "rooms": ["Carport", "Entrance", "Bedroom", "Living Room", "Kitchen", "Dining Area", "Innercourt", "Master Bedroom", "Bathroom"],
+              "price": null
+            },
+            {
+              "id": "samanea-avilla-suite",
+              "name": "Suite",
+              "land_area": 72,
+              "building_area": 36,
+              "bedrooms": 2,
+              "bathrooms": 1,
+              "carport": 1,
+              "features": ["Innercourt", "High Ceiling"],
+              "rooms": ["Carport", "Entrance", "Living Room", "Kitchen & Dining", "Bathroom", "Master Bedroom", "Bedroom", "Innercourt"],
+              "price": null
+            },
+            {
+              "id": "samanea-avilla-prime",
+              "name": "Prime",
+              "variant": "Corner Unit",
+              "land_area": 143,
+              "building_area": 60,
+              "bedrooms": 3,
+              "bathrooms": 2,
+              "carport": 2,
+              "features": ["Innercourt", "High Ceiling", "Dual Entrance"],
+              "rooms": ["Carport", "Entrance A", "Entrance B", "Living Room", "Innercourt", "Master Bedroom", "En-Suite Bathroom", "Kitchen & Dining Area", "Bedroom 2", "Bedroom 3", "Bathroom 2"],
+              "price": null
+            },
+            {
+              "id": "samanea-avilla-business-loft",
+              "name": "Business Loft",
+              "land_area": 107,
+              "building_area": 63,
+              "bedrooms": 2,
+              "bathrooms": 2,
+              "carport": 1,
+              "unit_count": 32,
+              "floors": 2,
+              "features": ["Rumah + Unit Usaha", "Home/Work"],
+              "usage_options": [
+                { "name": "The Working Home", "description": "Rumah + Unit Usaha (Lantai 1: Restoran, Lantai 2: Hunian)" },
+                { "name": "The Commune", "description": "Unit Usaha A + Unit Usaha B (Lantai 1: Minimarket, Lantai 2: Salon)" },
+                { "name": "The Business Unit", "description": "Unit Usaha 2 Lantai (Lantai 1: Cafe, Lantai 2: Cafe)" }
+              ],
+              "rooms_ground_floor": ["Carport", "Entrance A", "Entrance B (Akses ke Lt. 2)", "Stairs", "Commercial Space", "Toilet"],
+              "rooms_second_floor": ["Kitchen", "Service Area", "Bathroom", "Dining Area", "Living Room", "Master Bedroom", "Bedroom"],
+              "potential_customers": "±4000 pelanggan dari total 1300+ rumah di 3 cluster yang terhubung",
+              "price": null
+            }
+          ]
+        },
+        {
+          "id": "avilla-nova",
+          "name": "Cluster Avilla Nova",
+          "status": "Available",
+          "tagline": "Super Homes for Super Humans",
+          "hashtag": "#RumahSuperNova",
+          "concept": "Rumah pintar dengan tata ruang Open Plan dan fitur Innercourt, mengedepankan kenyamanan, kepraktisan & kesehatan",
+          "unit_types": [
+            {
+              "id": "samanea-avillanova-suite",
+              "name": "Nova Suite",
+              "land_area": 72,
+              "building_area": 36,
+              "bedrooms": 2,
+              "bathrooms": 1,
+              "carport": 1,
+              "features": ["Innercourt", "Open Plan", "High Ceiling"],
+              "price": null
+            },
+            {
+              "id": "samanea-avillanova-grandeur",
+              "name": "Nova Grandeur",
+              "land_area": 72,
+              "building_area": 36,
+              "building_area_note": "36+ m2",
+              "bedrooms": 2,
+              "bathrooms": 1,
+              "carport": 1,
+              "features": ["Innercourt", "Open Plan", "High Ceiling"],
+              "price": null
+            },
+            {
+              "id": "samanea-avillanova-prime",
+              "name": "Nova Prime",
+              "variant": "Corner Unit",
+              "land_area": 143,
+              "building_area": 60,
+              "building_area_note": "60+ m2",
+              "bedrooms": 3,
+              "bathrooms": 2,
+              "carport": 2,
+              "features": ["Innercourt", "Open Plan", "High Ceiling"],
+              "price": null
+            }
+          ]
+        }
+      ],
+      "landscape": {
+        "concept": "5-Layer Gardens",
+        "description": "Desain landscape berlapis 5: rumput, semak-semak, tanaman hias, bunga-bungaan, hingga pepohonan tinggi. Berfungsi sebagai filter alami penyaring polusi udara dan pengurang kebisingan.",
+        "layers": [
+          { "layer": 1, "plants": ["Rumput Gajah Mini"] },
+          { "layer": 2, "plants": ["Philodendron Xanadu", "Miana", "Lantana Camara"] },
+          { "layer": 3, "plants": ["Pucuk Merah", "Aralia Kadaka", "Kacang Kacangan"] },
+          { "layer": 4, "plants": ["Ketapang Kencana", "Cendrawasih", "Tabernae Putih"] },
+          { "layer": 5, "plants": ["Kamboja", "Cemara", "Trembesi"] }
+        ]
+      },
+      "marketing_gallery": {
+        "name": "Marketing Gallery & Show Units",
+        "address": "Ruko De Mansion Blok A No. 20-21, Jl. Jalur Sutera, Alam Sutera",
+        "phone": ["300 30 548", "0819 0110 5222"],
+        "email": "info@samaneahill.co.id",
+        "website": "www.samaneahill.co.id",
+        "instagram": "samanea_hill",
+        "app": "Samanea Hill Smart Property Tool App"
+      },
+      "disclaimer": "Gambar dan ilustrasi hanya memberikan gagasan utama dari proyek dan tidak bisa dijadikan referensi sehubungan dengan pengembangan proyek. Denah lantai dan ukuran lainnya adalah perkiraan dan tunduk pada survei akhir. Semua informasi, perencanaan, dan spesifikasi adalah benar pada saat cetak dan dapat sewaktu-waktu berubah tanpa pemberitahuan terlebih dahulu."
+    }
+  ]
+}

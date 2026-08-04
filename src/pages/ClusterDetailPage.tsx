@@ -42,6 +42,9 @@ export default function ClusterDetailPage() {
         <div className="mt-6 flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
           <div>
             <h1 className="text-3xl font-bold text-dark">{cluster.nama}</h1>
+            {cluster.tagline && (
+              <p className="mt-1 font-medium text-primary">{cluster.tagline}</p>
+            )}
             <p className="mt-1 text-muted">{cluster.project.nama}</p>
             {cluster.lokasi_nama && (
               <p className="mt-1 text-muted">📍 {cluster.lokasi_nama}</p>

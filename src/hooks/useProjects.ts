@@ -29,6 +29,8 @@ export function useProject(slug: string) {
           )
         `
         )
+        // Cluster sold disembunyikan juga di halaman detail project
+        .neq("clusters.status", "sold")
         .eq("slug", slug)
         .single(),
     [slug]

@@ -5,7 +5,15 @@
 
 export type UnitStatus = "available" | "indent" | "sold";
 
+export type ClusterStatus = "available" | "sold";
+
 export type BadgeLabel = "Unggulan" | "Promo" | "Stok Terbatas";
+
+// Keunggulan project (Innercourt, High Ceiling, dll) — kolom JSONB `keunggulan`
+export interface Keunggulan {
+  name: string;
+  description: string;
+}
 
 // --- 5.1 Tabel: projects ---
 export interface Project {
@@ -18,6 +26,12 @@ export interface Project {
   foto_urls: string[];
   fasilitas: string[];
   created_at: string; // timestamptz (ISO string)
+  // --- kolom konten asli (migration 002) ---
+  tagline: string | null;
+  konsep: string | null;
+  /** Spesifikasi bangunan: { pondasi: "Batu Kali", dinding: "...", ... } */
+  spesifikasi: Record<string, string> | null;
+  keunggulan: Keunggulan[] | null;
 }
 
 // --- 5.2 Tabel: clusters ---
@@ -34,6 +48,12 @@ export interface Cluster {
   featured: boolean;
   badge_label: BadgeLabel | string | null;
   created_at: string;
+  // --- kolom konten asli (migration 002) ---
+  tagline: string | null;
+  konsep: string | null;
+  /** 'sold' = habis terjual, disembunyikan dari listing publik */
+  status: ClusterStatus | null;
+  urutan: number | null;
 }
 
 // --- 5.3 Tabel: unit_types ---
@@ -51,6 +71,20 @@ export interface UnitType {
   foto_urls: string[];
   deskripsi: string | null;
   created_at: string;
+  // --- kolom konten asli (migration 002) ---
+  carport: number | null;
+  lantai: number | null;
+  /** Ukuran kavling, contoh: "6x12" */
+  kavling: string | null;
+  /** Contoh: "Corner Unit" */
+  varian: string | null;
+  /** Contoh: "Designer's Choice" */
+  badge_label: string | null;
+  /** Innercourt, High Ceiling, Open Plan, ... */
+  fitur: string[];
+  /** Daftar ruangan: Carport, Entrance, Living Room, ... */
+  ruangan: string[];
+  jumlah_unit: number | null;
 }
 
 // --- 5.4 Tabel: leads ---
@@ -86,8 +120,8 @@ export interface ProjectWithClusters extends Project {
 
 // Unit + cluster & project induknya (dipakai di halaman detail unit untuk breadcrumb & WA message)
 export interface UnitWithCluster extends UnitType {
-  cluster: Pick<Cluster, "id" | "nama" | "slug"> & {
-    project: Pick<Project, "id" | "nama" | "slug">;
+  cluster: Pick<Cluster, "id" | "nama" | "slug" | "status"> & {
+    project: Pick<Project, "id" | "nama" | "slug" | "spesifikasi">;
   };
 }
 

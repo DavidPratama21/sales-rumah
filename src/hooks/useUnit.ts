@@ -12,8 +12,8 @@ export function useUnit(unitSlug: string) {
           `
           *,
           cluster:clusters (
-            id, nama, slug,
-            project:projects (id, nama, slug)
+            id, nama, slug, status,
+            project:projects (id, nama, slug, spesifikasi)
           )
         `
         )
