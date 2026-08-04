@@ -12,8 +12,8 @@
 | Project | Rumah Pilihan — Portal Properti Far Point |
 | Tech Stack | React TS + Vite + Tailwind CSS + Supabase + Vercel |
 | Repo | `website-mama-samanea` (branch: `development`) |
-| Terakhir diupdate | 18 Juli 2026 |
-| Status saat ini | 🟢 Phase 2 selesai — semua halaman jalan dengan data Supabase live. Next: Phase 8 (QA) |
+| Terakhir diupdate | 4 Agustus 2026 |
+| Status saat ini | 🟢 Live dengan konten asli brosur (2 project · 5 cluster · 20 unit). Sisa: foto, harga asli, maps, sosmed, CMS |
 
 ---
 
@@ -224,6 +224,30 @@ Semua komponen dibangun dari file monolith Gemini Canvas, kemudian di-review, di
 | 8 | Fasilitas per project | Konfirmasi fasilitas bersama antar cluster ke sales | 🟡 Nanti |
 
 **Resolved:** ✅ Nomor WA = `+62 823-1127-5889` (PRD, sudah dikonfirmasi; nomor lama di .env tidak valid, sudah dihapus) · ✅ Deploy Vercel + env vars · ✅ Supabase live + seeded
+
+---
+
+## Konten Asli (4 Agustus 2026)
+
+Data brosur asli sudah masuk lewat `supabase/import-data-baru.mjs` (sumber: `data-baru.json`).
+
+| | Isi |
+|---|---|
+| Project | Maestria Residences, Samanea Hill |
+| Cluster tampil | Amerta, Avilla, Avilla Nova |
+| Cluster disembunyikan | Acacia, Albizia (status `sold`) |
+| Unit | 20 total, 13 di cluster yang tampil |
+
+**Foto yang masih kurang** (unit di cluster yang tampil):
+- ✅ Amerta — 6/6 unit ada
+- ✅ Avilla Nova — 3/3 unit ada (3 foto masing-masing)
+- ❌ **Avilla — 0/4 unit** (Grande, Suite, Prime, Business Loft) — folder hanya berisi 21 halaman booklet, belum dipisah per tipe
+- ❌ Foto cluster Amerta & foto project (Maestria, Samanea)
+
+**Catatan teknis:**
+- ⚠️ Harga masih **dummy** — ada di `HARGA_DUMMY` dalam `supabase/import-data-baru.mjs`, acuan brosur Avilla "mulai 400 jutaan". Ganti saat price list asli ada.
+- ⚠️ Foto di `public/images/` masih PNG besar (84 MB total, ada yang 6 MB/file). Perlu dikompres ke WebP sebelum dipakai di web, atau dipindah ke Supabase Storage.
+- Lokasi Maestria mengikuti brosur (**Parung Panjang**) — masih perlu konfirmasi sales karena PRD menyebut Bogor.
 
 ---
 
