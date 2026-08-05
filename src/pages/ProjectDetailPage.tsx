@@ -23,6 +23,8 @@ export default function ProjectDetailPage() {
     .map((c) => hargaMulai(c.unit_types))
     .filter((h): h is number => h !== null);
   const projectHargaMulai = clusterHarga.length > 0 ? Math.min(...clusterHarga) : null;
+  // Signature features dari brosur (kolom JSONB `keunggulan`)
+  const keunggulan = project.keunggulan ?? [];
 
   return (
     <div className="pt-24">
@@ -52,6 +54,27 @@ export default function ProjectDetailPage() {
         <div className="mt-8 max-w-3xl space-y-4 whitespace-pre-line text-dark">
           {project.deskripsi}
         </div>
+
+        {keunggulan.length > 0 && (
+          <div className="mt-12">
+            <SectionHeader
+              title="Keunggulan Hunian"
+              subtitle={`Yang membuat ${project.nama} berbeda`}
+              align="left"
+            />
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {keunggulan.map((k) => (
+                <div
+                  key={k.name}
+                  className="rounded-xl border border-border bg-white p-5"
+                >
+                  <h3 className="font-bold text-primary">{k.name}</h3>
+                  <p className="mt-2 text-sm text-muted">{k.description}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
 
         {project.fasilitas.length > 0 && (
           <div className="mt-10">
