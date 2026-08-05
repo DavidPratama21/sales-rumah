@@ -12,8 +12,8 @@
 | Project | Rumah Pilihan — Portal Properti Far Point |
 | Tech Stack | React TS + Vite + Tailwind CSS + Supabase + Vercel |
 | Repo | `website-mama-samanea` (branch: `development`) |
-| Terakhir diupdate | 4 Agustus 2026 |
-| Status saat ini | 🟢 Live dengan konten asli brosur (2 project · 5 cluster · 20 unit). Sisa: foto, harga asli, maps, sosmed, CMS |
+| Terakhir diupdate | 5 Agustus 2026 |
+| Status saat ini | 🟢 Live + CMS admin aktif di `/admin`. Sisa: foto asli, harga asli, maps, sosmed, meta share WA |
 
 ---
 
@@ -243,6 +243,28 @@ Data brosur asli sudah masuk lewat `supabase/import-data-baru.mjs` (sumber: `dat
 - ✅ Avilla Nova — 3/3 unit ada (3 foto masing-masing)
 - ❌ **Avilla — 0/4 unit** (Grande, Suite, Prime, Business Loft) — folder hanya berisi 21 halaman booklet, belum dipisah per tipe
 - ❌ Foto cluster Amerta & foto project (Maestria, Samanea)
+
+---
+
+## CMS Admin — Selesai (5 Agustus 2026)
+
+Panel admin live di **https://rumahpilihan.vercel.app/admin** · login: `davidprt202@gmail.com`
+
+| Fitur | Status |
+|---|---|
+| Login Supabase Auth + proteksi route | ✅ diuji |
+| Ubah harga & status unit | ✅ diuji (simpan → reload → tetap tersimpan) |
+| Edit spesifikasi, deskripsi, keunggulan, ruangan | ✅ |
+| Edit cluster (tagline, fasilitas, badge, maps, sembunyikan sold) | ✅ |
+| Edit project (deskripsi, fasilitas, foto, maps) | ✅ |
+| Tambah & hapus cluster / unit | ✅ |
+| Upload foto ke Supabase Storage + atur urutan | ✅ diuji (URL publik HTTP 200) |
+| Dashboard peringatan unit tanpa harga/foto | ✅ |
+
+Migration: `supabase/migration-003-cms-admin.sql` (sudah dijalankan).
+Bucket Storage `media` sudah dibuat (publik baca, hanya admin yang boleh upload).
+
+**Cara menambah admin baru:** Supabase Dashboard → Authentication → Users → Add user → centang *Auto Confirm User*.
 
 **Catatan teknis:**
 - ⚠️ Harga masih **dummy** — ada di `HARGA_DUMMY` dalam `supabase/import-data-baru.mjs`, acuan brosur Avilla "mulai 400 jutaan". Ganti saat price list asli ada.

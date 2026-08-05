@@ -23,6 +23,16 @@ React 19 + TypeScript + Vite · Tailwind CSS v4 (via `@tailwindcss/vite`, TANPA 
 - Bahasa UI dan copy: Indonesia. Warna brand di `@theme` (`primary` #7C1D2E merah marun, `cream` #FDF6EC).
 - Routing: `/` · `/properties` · `/projects/:slug` · `/projects/:slug/:clusterSlug` · `/projects/:slug/:clusterSlug/:unitSlug` · `*` 404.
 
+## CMS Admin (`/admin`)
+
+- Login: Supabase Auth (email+password). Akun dibuat manual lewat Dashboard → Authentication → Users (centang Auto Confirm). Tidak ada halaman daftar/registrasi.
+- Route admin di `App.tsx` di bawah `<AdminLayout />` — layout ini yang menjaga session; belum login → redirect `/admin/login`.
+- Data admin lewat `src/hooks/useAdmin.ts` — **tanpa** filter `status=sold` (admin harus lihat semua). Jangan pakai hook publik (`useClusters`) di halaman admin.
+- Pola form: state lokal `form` diisi lewat `useEffect` dari data fetch, `dirty` dihitung dengan membandingkan JSON. Tombol simpan mati saat tidak ada perubahan.
+- Input angka kosong disimpan sebagai `null`, bukan `0` — supaya "belum diisi" tetap terbaca (harga null → UI tampil "Hubungi Kami").
+- Upload foto: `PhotoUploader` → bucket `media`, path `clusters/<slug>` · `units/<slug>` · `projects/<slug>`. Nama file diberi timestamp+random agar tidak menimpa. Foto pertama = gambar utama.
+- Migration RLS admin: `supabase/migration-003-cms-admin.sql` (authenticated boleh tulis, anon tetap read-only).
+
 ## Supabase
 
 - Schema & RLS: `supabase/schema.sql` (referensi; DB live sudah di-setup). `supabase/seed.mjs` = backup seed, tidak dipakai (data diisi manual via SQL Editor).
