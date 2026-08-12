@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { NavLink } from "react-router-dom";
+import { NavLink, useLocation } from "react-router-dom";
 import { SITE_NAME } from "../../constants/config";
 import { waMessageGeneral } from "../../lib/wa";
 import { WAButton } from "./WAButton";
@@ -12,6 +12,11 @@ const NAV_LINKS = [
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const { pathname } = useLocation();
+
+  // Navbar transparan hanya di homepage (menimpa foto hero). Di halaman lain
+  // bagian atas berlatar cream, jadi navbar langsung putih supaya teks terbaca.
+  const diAtasHero = pathname === "/" && !scrolled;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -20,14 +25,23 @@ export function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // Di atas foto hero teks dibuat putih + bayangan tipis agar kontras
+  const warnaLogo = diAtasHero ? "text-white drop-shadow-md" : "text-primary";
+  const warnaLink = (isActive: boolean) =>
+    diAtasHero
+      ? `text-white drop-shadow-md ${isActive ? "underline underline-offset-8" : "hover:text-cream"}`
+      : isActive
+        ? "text-primary"
+        : "text-dark hover:text-primary";
+
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-colors ${
-        scrolled ? "bg-white shadow-md" : "bg-transparent"
+      className={`fixed top-0 right-0 left-0 z-50 transition-colors ${
+        diAtasHero ? "bg-linear-to-b from-black/45 to-transparent" : "bg-white shadow-md"
       }`}
     >
       <nav className="container mx-auto flex items-center justify-between px-4 py-4">
-        <NavLink to="/" className="text-xl font-bold text-primary">
+        <NavLink to="/" className={`text-xl font-bold transition-colors ${warnaLogo}`}>
           {SITE_NAME}
         </NavLink>
 
@@ -38,9 +52,7 @@ export function Navbar() {
               to={link.to}
               end
               className={({ isActive }) =>
-                `font-medium transition-colors hover:text-primary ${
-                  isActive ? "text-primary" : "text-dark"
-                }`
+                `font-medium transition-colors ${warnaLink(isActive)}`
               }
             >
               {link.label}
@@ -55,7 +67,12 @@ export function Navbar() {
           aria-label="Buka menu"
           className="flex h-10 w-10 items-center justify-center rounded-lg md:hidden"
         >
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" className="h-6 w-6 text-dark">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            className={`h-6 w-6 ${diAtasHero ? "text-white drop-shadow-md" : "text-dark"}`}
+          >
             {menuOpen ? (
               <path strokeWidth={2} strokeLinecap="round" d="M6 6l12 12M18 6L6 18" />
             ) : (

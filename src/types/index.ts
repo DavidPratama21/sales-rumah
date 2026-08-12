@@ -68,7 +68,8 @@ export interface UnitType {
   kamar_mandi: number | null;
   harga: number | null; // Rupiah (bigint di DB, number cukup di FE)
   status: UnitStatus | null;
-  foto_urls: string[];
+  foto_urls: string[]; // foto rumah — galeri utama
+  denah_urls: string[]; // gambar denah — section tersendiri
   deskripsi: string | null;
   created_at: string;
   // --- kolom konten asli (migration 002) ---

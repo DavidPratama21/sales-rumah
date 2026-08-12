@@ -36,6 +36,7 @@ type FormUnit = Pick<
   | "fitur"
   | "ruangan"
   | "foto_urls"
+  | "denah_urls"
 >;
 
 const FIELD_ANGKA = [
@@ -180,11 +181,27 @@ export default function UnitEditPage() {
 
       {/* --- Foto --- */}
       <section className="mt-6 rounded-xl border border-border bg-white p-6">
-        <h2 className="mb-4 font-bold text-dark">Foto Unit</h2>
+        <h2 className="mb-1 font-bold text-dark">Foto Rumah</h2>
+        <p className="mb-4 text-sm text-muted">
+          Tampak depan, interior, dan sekitar rumah. Tampil sebagai galeri utama.
+        </p>
         <PhotoUploader
           folder={`units/${form.slug}`}
           value={form.foto_urls}
           onChange={(v) => set("foto_urls", v)}
+        />
+      </section>
+
+      <section className="mt-6 rounded-xl border border-border bg-white p-6">
+        <h2 className="mb-1 font-bold text-dark">Denah Rumah</h2>
+        <p className="mb-4 text-sm text-muted">
+          Gambar denah / floor plan. Tampil di section terpisah dan ditampilkan utuh
+          (tidak dipotong) supaya ukuran ruangan tetap terbaca.
+        </p>
+        <PhotoUploader
+          folder={`denah/${form.slug}`}
+          value={form.denah_urls}
+          onChange={(v) => set("denah_urls", v)}
         />
       </section>
 
@@ -233,5 +250,6 @@ function pilihField(u: FormUnit): FormUnit {
     fitur: u.fitur,
     ruangan: u.ruangan,
     foto_urls: u.foto_urls,
+    denah_urls: u.denah_urls ?? [],
   };
 }

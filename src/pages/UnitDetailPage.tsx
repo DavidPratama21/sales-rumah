@@ -4,6 +4,7 @@ import { WAButton } from "../components/common/WAButton";
 import { Badge } from "../components/ui/Badge";
 import { ErrorMessage } from "../components/ui/ErrorMessage";
 import { LoadingSkeleton } from "../components/ui/LoadingSkeleton";
+import { DenahViewer } from "../components/unit/DenahViewer";
 import { PhotoGallery } from "../components/unit/PhotoGallery";
 import { useUnit } from "../hooks/useUnit";
 import { formatRp } from "../lib/format";
@@ -140,7 +141,16 @@ export default function UnitDetailPage() {
           </div>
         </div>
 
-        {/* Denah ruangan */}
+        {/* Gambar denah — tampil utuh, tidak dipotong seperti foto rumah */}
+        {unit.denah_urls?.length > 0 && (
+          <section className="mt-12">
+            <h2 className="mb-1 text-xl font-bold text-dark">Denah Rumah</h2>
+            <p className="mb-4 text-sm text-muted">Tata ruang tipe {unit.nama_tipe}</p>
+            <DenahViewer denah={unit.denah_urls} namaTipe={unit.nama_tipe} />
+          </section>
+        )}
+
+        {/* Daftar ruangan */}
         {unit.ruangan.length > 0 && (
           <section className="mt-12">
             <h2 className="mb-4 text-xl font-bold text-dark">Ruangan</h2>
